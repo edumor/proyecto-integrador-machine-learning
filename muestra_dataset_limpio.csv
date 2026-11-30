@@ -1,0 +1,501 @@
+fecha,servicio,dataset_id,titulo,id_organizacion,origen_consulta,tipo_origen_consulta,hits
+2025-05-01,portal,enargas_b4d85de6-21f0-4597-998f-5dd69c82c54f,Reclamos resueltos por las Distribuidoras de gas natural,enargas,navegador,navegador,142
+2025-06-01,portal,transporte_a9f98236-fe91-4dac-923f-f0ddd5810b3b,Postes Kilométricos,transporte,scrapy,apps_autor,7
+2025-04-01,portal,salud_c553d917-36f4-4063-ac02-1686a9120e1c,Vigilancia de Infecciones respiratorias agudas,salud,petalbot,otros_rastreadores,1
+2025-05-01,portal,educacion_1.0,Censos Docentes,educacion,google-read-aloud,utilidades,7
+2025-01-01,portal,obras_2,PMyE - Indicadores sociodemograficos,obras,guzzle,apps_autor,3
+2025-08-01,portal,produccion_d770d893-692b-4419-8aff-786a92c316a0,Diagnóstico federal de políticas productivas con enfoque de género en Argentina,produccion,navegador,navegador,41
+2025-02-01,api-series,sspm_332,Principales Indicadores del Sistema Financiero,sspm,gptbot,rastreadores_IA,294
+2025-11-01,portal,educacion_28.0,Censos Docentes,educacion,proximic,otros_rastreadores,1
+2025-11-01,portal,salud_c1643775-18e1-40fd-9e7f-0cebb5b1abe6,Defunciones Generales Mensuales ocurridas y registradas en la República Argentina.,salud,chatgpt-user,agentes_IA,171
+2025-10-01,portal,sspm_444,Canasta básica alimentaria y total. Ciudad de Buenos Aires,sspm,claudebot,rastreadores_IA,2
+2025-07-01,portal,jgm_20,Certificados Únicos Habilitantes de Circulación - CUHC,jgm,tiktokspider,utilidades,24
+2025-09-01,portal,sspm_39,Captura pesquera,sspm,meta-externalagent,rastreadores_IA,91
+2025-09-01,portal,sspre_2016,Presupuesto de la Administración Pública Nacional 2016.,sspre,navegador,navegador,103
+2025-10-01,portal,jgm_10,Nómina del personal civil de la Administración Pública Nacional (APN),jgm,python,apps_autor,574
+2025-12-01,portal,sspm_185,Cobros y pagos por tipo de servicio - Balance Cambiario,sspm,googleother,otros_rastreadores,2
+2025-03-01,portal,sspm_431,Expectativas de Inflación,sspm,yandexbot,otros_rastreadores,1
+2025-10-01,portal,pami_9937b24d-abad-45fb-8158-c1c5684d2635,Nomenclador de prácticas médicas- valor por cápitas y  módulos,pami,searchbot,rastreadores_IA,36
+2025-08-01,portal,sedronar_1,Estudios e Investigaciones. Últimas publicaciones,sedronar,amazonbot,rastreadores_IA,8
+2025-10-01,portal,enacom_DESPL-DE-RADIO-4G,Despliegue trimestral de radiobases 4G,enacom,googlebot,otros_rastreadores,134
+2025-04-01,portal,produccion_f3de9daa-f899-4132-9b42-5d245249bba2,Programa Ahora 12,produccion,gptbot,rastreadores_IA,5
+2025-08-01,portal,sspm_189,Política de Ingresos. Prestaciones de la seguridad social. ANSES,sspm,gptbot,rastreadores_IA,18
+2025-08-01,portal,sspm_337,Flujos monetarios netos de Inversión Extranjera Directa,sspm,googlebot,otros_rastreadores,9
+2025-02-01,portal,sspm_430,Relevamiento de Expectativas de Mercado (REM),sspm,amazonbot,rastreadores_IA,3
+2025-08-01,portal,sspre_2006,Presupuesto de la Administración Pública Nacional 2006.,sspre,amazonbot,otros_rastreadores,4
+2025-11-01,portal,produccion_79f79319-a6d0-416c-a194-777fa3d4808d,Distribución del empleo formal en el AMBA,produccion,googleother,otros_rastreadores,36
+2025-02-01,portal,energia_5ae5fbf9-5ab3-407b-a047-625bf27835aa,Transporte Eléctrico AT Estaciones Transformadoras,energia,googleother,otros_rastreadores,6
+2025-06-01,portal,sspm_10,Estimador Mensual de Actividad Económica (EMAE). Base 1993,sspm,whatsapp,utilidades,3
+2025-11-01,portal,agroindustria_b48e8e95-ff53-4782-a596-bbe9a0309c20,INASE - Establecimientos vigentes inscriptos en el RNCyFS,agroindustria,meta-externalagent,rastreadores_IA,18
+2025-02-01,portal,sspm_194,Índice de Precios al Consumidor de la Provincia de Córdoba. Base 2014 = 100,sspm,turnitin,otros_rastreadores,3
+2025-01-01,api-series,sspm_150,Valores de la Canasta Básica de Alimentos  y Canasta Básica Total.,sspm,python,apps_autor,3345
+2025-10-01,portal,produccion_178d90a9-43df-408c-92f4-36ad14885f99,Índice de Producción Industrial Mundial (IPI Mundial),produccion,claudebot,rastreadores_IA,7
+2025-02-01,portal,transporte_d67bd5a0-bd6e-4b02-a7ba-a9dd329b0d5e,Recorridos de servicios de colectivos AMBA,transporte,gptbot,rastreadores_IA,23
+2025-01-01,portal,sspm_334,Situación patrimonial del sistema financiero,sspm,semrushbot,otros_rastreadores,13
+2025-10-01,api-series,sspm_458,Ventas en centros de compras nacional,sspm,googledocs,apps_autor,8
+2025-05-01,portal,transporte_1f3fa9d5-471e-4fce-aad8-2f074151d9a8,Aeródromos,transporte,amazonbot,otros_rastreadores,4
+2025-07-01,api-series,agroindustria_6d036c22-04ba-4c79-bdc7-bbc68ade3c78,Forestales - Tamaño y cantidad de focos de incendios,agroindustria,navegador,navegador,29
+2025-08-01,portal,agroindustria_9a532501-3d40-4199-960f-06f5b24e3ab8,Soja - destino industrial,agroindustria,meta-externalagent,rastreadores_IA,273
+2025-10-01,portal,shn_01,Estaciones Mareográficas,shn,dotbot,otros_rastreadores,1
+2025-01-01,portal,ambiente_16.0,Estado del bosque nativo,ambiente,meta-externalagent,rastreadores_IA,189
+2025-05-01,portal,dine_1,Preservación de Resultados Electorales,dine,googleother,otros_rastreadores,1
+2025-01-01,portal,sspm_357,Exportaciones por provincia y por país de destino,sspm,searchbot,rastreadores_IA,9
+2025-11-01,portal,enacom_NUMER-NO-GEOGR,Numeración no geográfica,enacom,amazonbot,otros_rastreadores,4
+2025-01-01,portal,energia_ce3693c7-4cab-40a1-9705-5b25b3d9145c,Notas y multas a empresas de GLP,energia,dotbot,otros_rastreadores,2
+2025-02-01,portal,sspm_152,"Asalariados registrados del sector privado, por rama de actividad de la ocupación principal.",sspm,amazonbot,otros_rastreadores,1
+2025-02-01,portal,sspm_191,Prestaciones de la seguridad social. Seguimiento Físico-Financiero.,sspm,semrushbot,otros_rastreadores,10
+2025-08-01,api-series,sspm_145,Índice de Precios al Consumidor Nacional (IPC). Base diciembre 2016.,sspm,whatsapp,utilidades,2
+2025-06-01,portal,agroindustria_fd345982-d53c-4fea-bc9b-151caa6a3780,Tabaco - Producción,agroindustria,tiktokspider,utilidades,20
+2025-02-01,portal,produccion_a9c52e20-3e9e-4fb7-8186-d13c4c238c51,Fichas Sectoriales CEP XXI,produccion,dataforseobot,otros_rastreadores,3
+2025-11-01,portal,otros_siep_16,Indicadores de Empleo de Trabajadores Registrados (OEDE) - Discontinuado,otros,adsbot-google-mobile,otros_rastreadores,1
+2025-02-01,portal,sspm_446,Canasta básica total. Regiones del país,sspm,amazonbot,rastreadores_IA,6
+2025-04-01,portal,sspm_187,Política de Ingresos. Prestaciones de la seguridad social. BESS-MTESS,sspm,navegador,navegador,44
+2025-09-01,portal,transporte_04d3c354-e892-4495-b87a-cd5c3090135e,Subsidios al transporte público de pasajeros,transporte,navegador,navegador,213
+2025-11-01,portal,desarrollo-social_70583b90-d36c-4f9e-accf-4272e557ac8f,Microcréditos otorgados,desarrollo-social,searchbot,rastreadores_IA,15
+2025-09-01,portal,agroindustria_768441fd-5d81-4092-a590-1162f6735485,Ganadería - Producción de carne bovina,agroindustria,googleother,otros_rastreadores,2
+2025-10-01,portal,salud_5b7b2efb-111a-48eb-9476-c5871f5f8f11,Registro Nacional de Investigaciones en Salud (RENIS),salud,bytespider,otros_rastreadores,70
+2025-11-01,portal,produccion_9f440fb8-53a8-4885-b409-9e92b243457d,Archivo 1997-2018: Sector Externo,produccion,dotbot,otros_rastreadores,6
+2025-05-01,api-series,sspm_60,Pobreza e indigencia. EPH puntual.,sspm,semrushbot,otros_rastreadores,2
+2025-01-01,portal,sspm_301,Distribución personal del ingreso por  deciles,sspm,meta-externalagent,rastreadores_IA,137
+2025-08-01,portal,sspm_116,Índice de Tipo de Cambio Real Multilateral Base 17 de Diciembre de 2015 = 100,sspm,yandexbot,otros_rastreadores,1
+2025-02-01,portal,agroindustria_813cbfc9-f241-457f-93b5-a4a727576646,Azúcar - Exportaciones,agroindustria,navegador,navegador,17
+2025-01-01,portal,sspm_330,Datos históricos de la industria automotriz,sspm,amazonbot,otros_rastreadores,2
+2025-01-01,portal,ambiente_894b56e5-6861-4863-965c-3ba12da7edd3,Muestreos de calidad de agua de Red de Intercambio de Información de los Gobiernos Locales (RIIGLO),ambiente,bingbot,otros_rastreadores,64
+2025-01-01,portal,sspm_160,Balance de Pagos (MBP6),sspm,googlebot,otros_rastreadores,45
+2025-06-01,portal,smn_8,Estadísticas Climáticas Normales,smn,meta-externalagent,rastreadores_IA,1707
+2025-06-01,portal,salud_67f369fb-2b03-4f95-b751-9890bd3a7f38,Vacunas contra COVID-19. Dosis Aplicadas en la República Argentina,salud,bingbot,otros_rastreadores,21
+2025-08-01,portal,energia_91cff942-0fd8-487b-a805-e525b1bfcb02,Anuarios de Cooperativas Eléctricas,energia,amazonbot,otros_rastreadores,2
+2025-03-01,portal,agroindustria_aa0600b2-13f7-45be-8fdf-656262d73005,SENASA - Movimientos bovinos,agroindustria,whatsapp,utilidades,1
+2025-02-01,portal,agroindustria_744112c1-c7e0-48a9-a7ad-6b6a0c277b03,Sorgo - destino industrial,agroindustria,dotbot,otros_rastreadores,2
+2025-12-01,portal,seguridad_5,Estadísticas sobre uso racional de la fuerza y empleo de armas de fuego en Fuerzas Federales,seguridad,navegador,navegador,92
+2025-03-01,portal,educacion_1.0,Censos Docentes,educacion,chatgpt-user,agentes_IA,7
+2025-05-01,portal,salud_7fd3f531-9aeb-45ea-9395-cfcc4af61515,Tasa de Mortalidad Fetal Total,salud,navegador,navegador,236
+2025-08-01,portal,energia_83fd2c3f-e0f5-4d56-a3ef-828eac226ba9,Inversiones en mercado de hidrocarburos upstream,energia,yahoo link preview,utilidades,1
+2025-11-01,portal,agroindustria_d1b9696f-95e5-4918-a59c-471c16082328,Trigo pan - destino industrial,agroindustria,navegador,navegador,25
+2025-12-01,portal,ssn_94ee9d7e-e4cb-4077-a17b-c4d28ad3efb9,Entidades aseguradoras en proceso de liquidación,ssn,googleother,otros_rastreadores,3
+2025-02-01,portal,agroindustria_110dc1d7-adcb-4700-aecb-dcc3d01b3d95,Lácteos - Calidad higiénico sanitaria de la leche cruda a nivel departamental,agroindustria,bytespider,otros_rastreadores,12
+2025-03-01,portal,ambiente_21.0,Áreas protegidas nacionales,ambiente,whatsapp,utilidades,8
+2025-05-01,portal,aaip_4,Resultados del Índice de Transparencia Activa,aaip,chatgpt-user,agentes_IA,2
+2025-10-01,portal,sspm_384,Cuentas Nacionales 1935-1962,sspm,googlebot,otros_rastreadores,184
+2025-01-01,portal,sspm_451,Gasto Público Consolidado,sspm,searchbot,rastreadores_IA,23
+2025-02-01,portal,transporte_daa25bf0-5cf3-4c92-98c2-47d8d25e3ff5,SUBE Operaciones de viaje por mes de Región Metropolitana de Buenos Aires,transporte,yandexbot,otros_rastreadores,1
+2025-05-01,portal,agroindustria_e217791c-e898-4204-8a62-63273cf81ef7,INV - Producción de uvas,agroindustria,navegador,navegador,202
+2025-02-01,portal,sspm_431,Expectativas de Inflación,sspm,searchbot,rastreadores_IA,5
+2025-01-01,portal,sspm_66,Puestos de trabajo declarados  por sector de actividad económica,sspm,semrushbot,otros_rastreadores,17
+2025-02-01,api-series,defensa_b026cef2-d1cb-4081-a545-2691bfe2c835,Personal Militar según Género,defensa,proximic,otros_rastreadores,2
+2025-11-01,portal,justicia_42720e56-2274-4ad5-820d-c366d784bc8c,Línea 137 - víctimas de violencia familiar - llamados e intervenciones domiciliarias,justicia,semrushbot,otros_rastreadores,76
+2025-05-01,portal,trabajo_1,Programa de Recuperación Productiva II,trabajo,semrushbot,otros_rastreadores,19
+2025-05-01,portal,obras_13,"Actividad económica, empleo y pobreza - Mercado de trabajo",obras,perplexity-user,agentes_IA,3
+2025-10-01,portal,sspm_98,Índice de Precios al Consumidor Nacional Urbano (IPC-NU). Base 10/2013 - 9/2014. SERIE DISCONTINUADA,sspm,no identificado,no identificado,2
+2025-08-01,portal,agroindustria_bcfd12ad-477a-43f5-a528-85d76ce7b6f1,SENASA - Movimientos bubalinos,agroindustria,googlebot,otros_rastreadores,11
+2025-01-01,portal,energia_335210fc-64b6-4d75-8e31-211bf3291748,Producción de hidrocarburos - Productores de GLP,energia,bingbot,otros_rastreadores,9
+2025-10-01,portal,sspm_24,Índice de precios implícitos de la Oferta y Demanda Globales. Base 1993,sspm,bingbot,otros_rastreadores,36
+2025-10-01,portal,sspm_357,Exportaciones por provincia y por país de destino,sspm,gptbot,rastreadores_IA,20
+2025-03-01,portal,transporte_58e3b9bd-8590-412f-bb80-f40ceb730e5e,SUBE - Cantidad de tarjetas (usuarios) por día en AMBA.,transporte,python,apps_autor,1
+2025-02-01,api-series,agroindustria_8ae4865f-d2f2-45a2-9343-7a4a12728a90,"Soja - siembra, cosecha, producción, rendimiento",agroindustria,navegador,navegador,237
+2025-02-01,portal,energia_6cd06091-3498-457a-87cd-be1bf50f9e40,Distribución Eléctrica Edesur,energia,meta-externalagent,rastreadores_IA,792
+2025-08-01,portal,energia_590d1284-fd6d-4686-afd8-b3da5d90a6e9,Producción de Petróleo y Gas (SESCO),energia,semrushbot,otros_rastreadores,329
+2025-11-01,portal,ambiente_09924bea-0458-4777-ab54-e74cbc5d3e8e,Indicadores de emisiones de gases de efecto invernadero (GEI),ambiente,semrushbot,otros_rastreadores,290
+2025-08-01,portal,transporte_f694aab5-7995-466b-bb8f-315e2c85d176,Caminos Terciarios,transporte,bingbot,otros_rastreadores,16
+2025-03-01,portal,sspm_360,"Cantidad de empresas exportadoras por sector de actividad, rangos de exportación y saldo comercial",sspm,turnitin,otros_rastreadores,2
+2025-09-01,portal,produccion_44017f12-a280-4ae1-b8b0-2ba8f88b96c1,Registro de Importación del Sector Editorial (RISE),produccion,facebookexternalhit,utilidades,4
+2025-07-01,portal,sspm_380,Índice de Confianza del Consumidor,sspm,semrushbot,otros_rastreadores,8
+2025-10-01,portal,ambiente_8163b720-c40b-4cc7-b173-dd3311a0a861,Fiscalizaciones por área temática,ambiente,semrushbot,otros_rastreadores,81
+2025-07-01,portal,dine_5,Resultados Provisionales Elecciones 2015,dine,navegador,navegador,109
+2025-10-01,portal,sspm_367,Demanda de electricidad,sspm,chatgpt-user,agentes_IA,16
+2025-05-01,portal,pami_f312a9f9-01d4-4ecc-851a-1e7a363312ce,Compras y contrataciones de Nivel Central ABRIL 2022,pami,navegador,navegador,5
+2025-01-01,portal,sspm_370,Índice de Confianza en el Gobierno,sspm,barkrowler,otros_rastreadores,1
+2025-10-01,portal,cultura_7ffb2e54-c373-4636-b5d0-b134638479e3,Cuenta Satélite de Cultura: Gasto Público,cultura,bytespider,otros_rastreadores,20
+2025-03-01,portal,sspm_10,Estimador Mensual de Actividad Económica (EMAE). Base 1993,sspm,navegador,navegador,46
+2025-01-01,api-series,sspm_376,Esquema Ahorro - Inversión - Financiamiento. Instituciones de la Seguridad Social. Base Caja.,sspm,navegador,navegador,18
+2025-05-01,portal,sspm_109,Índice de Costo de la Construcción (ICC),sspm,bingbot,otros_rastreadores,40
+2025-02-01,portal,transporte_fb9311f5-b99a-4746-b7c5-eace0035008c,Terminales Automáticas SUBE,transporte,gptbot,rastreadores_IA,23
+2025-06-01,portal,transporte_04d3c354-e892-4495-b87a-cd5c3090135e,Subsidios al transporte público de pasajeros,transporte,googlebot,otros_rastreadores,12
+2025-08-01,api-series,sspm_453,Índice de Producción Industrial Manufacturero (IPI),sspm,googlebot,otros_rastreadores,3
+2025-11-01,portal,transporte_fb9311f5-b99a-4746-b7c5-eace0035008c,Terminales Automáticas SUBE,transporte,awariobot,otros_rastreadores,1
+2025-08-01,api-series,agroindustria_9bb35ee6-11d8-4e7f-9da9-5135519cbe4b,Arroz cáscara - Destino industrial,agroindustria,googlebot,otros_rastreadores,10
+2025-01-01,portal,sspm_332,Principales Indicadores del Sistema Financiero,sspm,no identificado,no identificado,3
+2025-12-01,api-series,sspm_303,Tasa de asalarización y de asalariados sin descuento jubilatorio. EPH Continua.,sspm,googleother,otros_rastreadores,5
+2025-01-01,portal,salud_01ede118-2c3e-4f92-b943-cec5770ad83e,Serie histórica de nacimientos ocurridos en argentina por jurisdicción,salud,google-read-aloud,utilidades,6
+2025-11-01,portal,salud_2ccd96b6-8cfc-4cd2-a685-6d2298a97b60,Tasas de sífilis por 100 mil habitantes por sexo y jurisdicción de residencia,salud,bytespider,otros_rastreadores,43
+2025-03-01,portal,enacom_SANCI-A-PREST,Sanciones a operadores por reclamos iniciados por los usuarios,enacom,amazonbot,otros_rastreadores,16
+2025-08-01,portal,justicia_70fc10e1-aa70-4dc9-9dfb-478875f684d8,Sistema Nacional de Estadísticas sobre Ejecución de la Pena - SNEEP - Series de tiempo,justicia,searchbot,rastreadores_IA,138
+2025-01-01,portal,spu_9a82d7db-4a76-442b-ad27-15feaaec7f2c,Instituciones de Educación Superior  Estatales,spu,yandexbot,otros_rastreadores,10
+2025-11-01,portal,mineria_14,Comercio de Minerales de Argentina (SIACAM),mineria,bytespider,otros_rastreadores,182
+2025-08-01,portal,energia_e3de3fc1-c140-44b4-a5da-1c0e54ba8a03,"GLP - Parque de envases hábiles de 10, 15 y 45 Kg. de capacidad",energia,bingbot,otros_rastreadores,37
+2025-07-01,portal,sspm_120,Poder de compra de las exportaciones de bienes y ganancia del intercambio,sspm,bingbot,otros_rastreadores,4
+2025-04-01,portal,produccion_ea764a23-bd04-42bb-a8ba-a601c9b684fd,Programa NODOS de la Economía del Conocimiento,produccion,dotbot,otros_rastreadores,1
+2025-11-01,portal,sspm_356,Costo del Nivel de Vida en la Capital Federal.,sspm,tiktokspider,utilidades,2
+2025-10-01,portal,defensa_c864a572-e5e9-4727-aee3-bed0faab88a1,Ministros de Defensa,defensa,bytespider,otros_rastreadores,8
+2025-08-01,portal,ambiente_42.0,Salud,ambiente,meta-externalagent,rastreadores_IA,968
+2025-04-01,portal,sspre_2013,Presupuesto de la Administración Pública Nacional 2013.,sspre,googlebot,otros_rastreadores,33
+2025-08-01,portal,sspm_304,Lebac mercado secundario,sspm,meta-externalagent,rastreadores_IA,684
+2025-08-01,api-series,obras_10,Sistema sociodemográfico - Cuidados,obras,bingbot,otros_rastreadores,62
+2025-04-01,portal,ambiente_40.0,Ley Yolanda,ambiente,meta-externalagent,rastreadores_IA,264
+2025-11-01,api-series,agroindustria_342199d3-c1b0-402b-9058-ba1b6cde0c8b,"Cebada cervecera - siembra, cosecha, producción, rendimiento",agroindustria,bingbot,otros_rastreadores,4
+2025-06-01,portal,salud_89f2a927-5d69-4cfd-a169-22c4326afaf7,Cantidad de Reclamos Realizados en  la Superintendencia de Servicios de Salud,salud,claudebot,rastreadores_IA,2
+2025-06-01,portal,ambiente_30.0,Actividad industrial,ambiente,meta-externalagent,rastreadores_IA,1287
+2025-02-01,portal,energia_d29ba763-7ae5-4e18-85bf-03c323bbd163,Energías Renovables - Balance por radio censal de Energía derivada de la Biomasa WISDOM,energia,bytespider,otros_rastreadores,35
+2025-11-01,portal,inti_1.0,Oferta tecnológica del Instituto Nacional de Tecnologia Industrial,inti,yandexbot,otros_rastreadores,5
+2025-01-01,portal,enacom_NUMER-NO-GEOGR,Numeración no geográfica,enacom,semrushbot,otros_rastreadores,58
+2025-11-01,portal,transporte_254f0d95-2a1e-481d-bbfd-9f98a4d694bf,Operaciones de un día hábil promedio sectorizados en hexágonos de 600m por Modo de transporte y Hora,transporte,meta-externalagent,rastreadores_IA,211
+2025-02-01,portal,sspm_43,Principales variables ocupacionales. EPH continua. Actividad,sspm,dotbot,otros_rastreadores,2
+2025-05-01,portal,defensa_c65c06be-2305-4776-b9a3-2b8d23c37bd7,Programa de Investigación y Desarrollo para la Defensa (PIDDEF),defensa,navegador,navegador,258
+2025-11-01,portal,desarrollo-social_3767bc2b-1a9b-4270-83ad-0cddefbcbe0f,Proyectos de integración socio urbana,desarrollo-social,yandexbot,otros_rastreadores,6
+2025-10-01,portal,sspm_310,Brasil Salario medio real,sspm,tiktokspider,utilidades,18
+2025-11-01,api-series,sspm_387,Producto Interno Bruto Sectorial 1980-1990,sspm,googleother,otros_rastreadores,12
+2025-07-01,portal,enacom_LICEN-AUDIO-OTORG-ANUAL,Licencias audiovisuales otorgadas anualmente,enacom,meta-externalagent,rastreadores_IA,22
+2025-03-01,portal,energia_4d8592fc-0ced-4e58-8d6b-0e8548190c26,Participación de importaciones mineras por rubro,energia,dotbot,otros_rastreadores,3
+2025-05-01,portal,enacom_RADIO-4G-DESPL-POR-TRIME,Radiobases 4G desplegadas por trimestre y provincia,enacom,amazonbot,rastreadores_IA,2
+2025-09-01,portal,transporte_d67bd5a0-bd6e-4b02-a7ba-a9dd329b0d5e,Recorridos de servicios de colectivos AMBA,transporte,tiktokspider,utilidades,5
+2025-05-01,api-series,sspm_145,Índice de Precios al Consumidor Nacional (IPC). Base diciembre 2016.,sspm,yandexbot,otros_rastreadores,7
+2025-04-01,portal,energia_5ae5fbf9-5ab3-407b-a047-625bf27835aa,Transporte Eléctrico AT Estaciones Transformadoras,energia,petalbot,otros_rastreadores,1
+2025-08-01,portal,turismo_b5819e9b-5edf-4aad-bd39-a81158a2b3f3,Encuesta de Viajes y Turismo de los Hogares (EVyTH) - Microdatos,turismo,meta-externalagent,rastreadores_IA,122
+2025-09-01,portal,sspm_328,Remuneración neta por sector de actividad económica en el sector privado,sspm,navegador,navegador,31
+2025-08-01,api-series,sspm_386,Producto Interno Bruto 1950-1964,sspm,googlebot,otros_rastreadores,21
+2025-04-01,portal,transporte_a615d532-f4bc-4148-815c-aa0d96d22197,"SUBE Operaciones de viaje por mes de Región Metropolitana de Buenos Aires, agregado",transporte,claudebot,rastreadores_IA,1
+2025-07-01,portal,energia_1de93a11-047b-4665-93b7-f2927fc50f89,Distribución de petróleo,energia,meta-externalagent,rastreadores_IA,309
+2025-01-01,portal,cultura_4d4f3ebb-e2e7-4679-bebf-ec4aa6e389d2,Sector teatral,cultura,meta-externalagent,rastreadores_IA,107
+2025-08-01,portal,sspm_79,Saldo Comercial por Países y Regiones (FOB-CIF),sspm,gptbot,rastreadores_IA,25
+2025-02-01,portal,energia_6cc59d1d-811d-40ae-a6a9-89735dc6af1e,GLP - Paridad de Exportación de referencia,energia,bingbot,otros_rastreadores,18
+2025-02-01,portal,justicia_d59c2d29-d561-4ad2-a032-cc82b40db2d3,Base SAIJ de Normativa Provincial,justicia,googleother,otros_rastreadores,1
+2025-04-01,api-series,obras_4,PMyE - Indicadores de contexto - Agua Potable y Saneamiento 2,obras,dotbot,otros_rastreadores,6
+2025-11-01,portal,jgm_20,Certificados Únicos Habilitantes de Circulación - CUHC,jgm,dotbot,otros_rastreadores,15
+2025-03-01,portal,transporte_b0b231b9-e85d-44e9-8da9-eaff3af2d422,Puertos,transporte,amazonbot,rastreadores_IA,7
+2025-11-01,portal,produccion_369e2ef5-f8bc-4b37-a3e7-f7ad8d5fceb7,Innovación productiva: empresas que más invierten en I+D a nivel mundial,produccion,chatgpt-user,agentes_IA,19
+2025-10-01,portal,agroindustria_15fbd380-fa31-436c-9283-457c23e30ecc,Apicultura - Registro Nacional de Productores Apícolas,agroindustria,thinkbot,otros_rastreadores,3
+2025-05-01,portal,seguridad_6,Homicidios dolosos. Sistema de Alerta Temprana. Estadísticas criminales en la República Argentina.,seguridad,google-read-aloud,utilidades,3
+2025-08-01,portal,acumar_e75a263a-e356-44ef-bef3-50ac1e3e80ae,Solicitudes de Información Pública 2018 - ACUMAR,acumar,awariobot,otros_rastreadores,132
+2025-08-01,portal,sspm_68,"Remuneración neta de los puestos de trabajo, por sector de actividad económica",sspm,navegador,navegador,73
+2025-03-01,portal,produccion_9f440fb8-53a8-4885-b409-9e92b243457d,Archivo 1997-2018: Sector Externo,produccion,dotbot,otros_rastreadores,1
+2025-05-01,portal,produccion_eb540680-66a2-47d4-9508-d54f7ff5a4dd,Asistencia de Emergencia al Trabajo y la Producción (ATP),produccion,searchbot,rastreadores_IA,5
+2025-08-01,portal,sspm_120,Poder de compra de las exportaciones de bienes y ganancia del intercambio,sspm,googlebot,otros_rastreadores,3
+2025-04-01,api-series,sspm_378,"Esquema Ahorro - Inversión - Financiamiento. EEPP, PAMI, Fondos Fiduciarios y Otros. Base Caja",sspm,bingbot,otros_rastreadores,2245
+2025-06-01,portal,salud_e06fad52-4bdc-40c6-ac28-6c0cbfa0e82e,Vuelos de Aerolineas Argentinas - COVID-19,salud,navegador,navegador,85
+2025-03-01,portal,justicia_852b58b1-98b5-4f80-9f80-62e09cf3cfbb,Estadística de trámites de maquinarias,justicia,googlebot,otros_rastreadores,15
+2025-05-01,portal,otros_siep_3,GPS Empresas - Discontinuado,otros,petalbot,otros_rastreadores,2
+2025-01-01,portal,sspm_143,Estimador Mensual de Actividad Económica (EMAE). Base 2004,sspm,meta-externalagent,rastreadores_IA,139
+2025-12-01,portal,otros_siep_5,Indicadores Sectoriales de Agroindustria - Discontinuado,otros,bytespider,otros_rastreadores,5
+2025-09-01,portal,salud_fd5fc69f-0d30-4125-b7b5-d6d632739324,Legisalud Argentina,salud,bytespider,otros_rastreadores,5
+2025-01-01,portal,produccion_ab770a3b-dfc8-4851-9ae4-d849382da317,Régimen de Integración de Motocicletas,produccion,yandexbot,otros_rastreadores,1
+2025-11-01,portal,sspm_173,IPC Nacional. Tasas de variación mensual por Categorías. Base Dic-2016,sspm,dotbot,otros_rastreadores,9
+2025-08-01,portal,produccion_a8ce8d8d-27af-4bd6-8184-6d3d5248ef86,Registro MiPyME,produccion,gptbot,rastreadores_IA,4
+2025-02-01,portal,sspm_46,Principales variables ocupacionales. EPH continua. Subocupación,sspm,amazonbot,otros_rastreadores,3
+2025-04-01,portal,energia_e06ad11c-7ede-420d-a608-83fa8a9156c4,Partes diarios de gas natural,energia,bingbot,otros_rastreadores,10
+2025-02-01,portal,agroindustria_0b1e7535-f267-4d7f-9fc8-f35f4c081f5c,Lácteos - Producción nacional de leche por mes y por año,agroindustria,yahoo! slurp,otros_rastreadores,1
+2025-10-01,portal,ambiente_9052dd12-505e-456e-9162-e3abdf60dba9,Programa de Reconversión Industrial - PRI,ambiente,semrushbot,otros_rastreadores,91
+2025-08-01,portal,enacom_AUTOR-RADIO-84464,Cantidad autorizaciones radioeléctricas,enacom,no identificado,no identificado,2
+2025-07-01,portal,jgm_5,Asignación Salarial de las Autoridades Superiores del Poder Ejecutivo Nacional,jgm,meta-externalagent,rastreadores_IA,1391
+2025-02-01,portal,sspm_174,Series históricas de estadísticas monetarias,sspm,semrushbot,otros_rastreadores,14
+2025-08-01,portal,defensa_c65c06be-2305-4776-b9a3-2b8d23c37bd7,Programa de Investigación y Desarrollo para la Defensa (PIDDEF),defensa,otro bot,otros_rastreadores,1
+2025-11-01,portal,produccion_fd3a8150-9dac-4fe9-8c8a-beaae2e42252,Archivo 2009-2019: Indicadores Sectoriales de Transporte y Logística,produccion,ccbot/2.0,otros_rastreadores,1
+2025-02-01,portal,agroindustria_b8d69703-ebc5-4cc0-a52c-0cc9e404489f,Granos - Centros de acopio,agroindustria,petalbot,otros_rastreadores,4
+2025-07-01,portal,justicia_3d94a934-ef05-40c9-820d-319879ba3473,Derecho de autor. Registro de obras publicadas,justicia,meta-externalagent,rastreadores_IA,584
+2025-08-01,portal,interior_940cde74-532a-4636-b45c-19ab809f43bc,Solicitudes de Acceso a la Información Pública,interior,amazonbot,rastreadores_IA,1
+2025-10-01,portal,sspm_66,Puestos de trabajo declarados  por sector de actividad económica,sspm,amazonbot,otros_rastreadores,1
+2025-12-01,api-series,sspm_22,Índice de precios implícitos del Valor Agregado Bruto. Base 1993,sspm,gptbot,rastreadores_IA,42
+2025-03-01,portal,produccion_1ef8d11b-117b-477d-b513-6c8ddf00185c,Programa FORTALECER,produccion,bingbot,otros_rastreadores,20
+2025-08-01,portal,agroindustria_35c36c7f-b8e9-4528-abf1-d3bbd62ee659,Aves - Consumo de carne aviar,agroindustria,chatgpt-user,agentes_IA,2
+2025-05-01,portal,salud_ceaa8e87-297e-4348-84b8-5c643e172500,Vigilancia de las enfermedades por virus del Dengue y Zika,salud,google-read-aloud,utilidades,24
+2025-08-01,portal,produccion_369e2ef5-f8bc-4b37-a3e7-f7ad8d5fceb7,Innovación productiva: empresas que más invierten en I+D a nivel mundial,produccion,googlebot,otros_rastreadores,25
+2025-12-01,portal,agroindustria_672fe228-086e-4c00-bbe0-3500f8cfd62e,Ganadería - Indicadores bovinos mensuales,agroindustria,bytespider,otros_rastreadores,6
+2025-08-01,portal,justicia_193c7501-9628-4cb6-8a25-33b26963a55c,Procuración General de la Nación - Casos,justicia,meta-externalagent,rastreadores_IA,269
+2025-11-01,portal,enacom_LICEN-AUDIO-OTORG-ANUAL,Licencias audiovisuales otorgadas anualmente,enacom,dotbot,otros_rastreadores,16
+2025-02-01,portal,justicia_bdac15f5-7b47-4d94-ac3f-ebdfcece1c4c,Consultas efectuadas en los Centros de Acceso a la Justicia -CAJ-,justicia,bytespider,otros_rastreadores,11
+2025-10-01,api-series,sspm_371,Cuentas Nacionales 1970-1980. Base 1970,sspm,chatgpt-user,agentes_IA,2
+2025-03-01,portal,obras_31,"Asentamientos humanos, sistemas de ciudades e infraestructuras - Equipamiento educativo",obras,turnitin,otros_rastreadores,1
+2025-08-01,portal,energia_21a54fa2-539d-4570-b1cd-679d54229d2f,Padrón de operadores autorizados para la venta de combustibles líquidos,energia,semrushbot,otros_rastreadores,24
+2025-01-01,portal,salud_29e8fcd4-2f27-4034-b869-f627620dd10f,Total de beneficiarios inscriptos al Programa Sumar con Cobertura Efectiva Básica (CEB),salud,googleother,otros_rastreadores,1
+2025-12-01,portal,dine_3,Resultados Provisionales Elecciones 2011,dine,bytespider,otros_rastreadores,1
+2025-06-01,portal,sspm_173,IPC Nacional. Tasas de variación mensual por Categorías. Base Dic-2016,sspm,semrushbot,otros_rastreadores,6
+2025-05-01,portal,spu_ae944f17-e50b-4ca1-8a03-3b51d3ca9a2a,Instituciones de Educación Superior  Privadas,spu,perplexity-user,agentes_IA,15
+2025-01-01,portal,sspm_373,Esquema Ahorro - Inversión - Financiamiento. Tesoro Nacional. Base Caja.,sspm,bytespider,otros_rastreadores,102
+2025-03-01,portal,renaper_7,Población Nacionalizada en Argentina,renaper,turnitin,otros_rastreadores,2
+2025-03-01,portal,salud_1dc8e69e-15f9-4fd3-ac3c-15db3843693c,Cantidad de capacitaciones y personas capacitadas en la temática de diversidad sexual y corporal,salud,bingbot,otros_rastreadores,20
+2025-07-01,portal,agroindustria_aa0600b2-13f7-45be-8fdf-656262d73005,SENASA - Movimientos bovinos,agroindustria,whatsapp,utilidades,1
+2025-06-01,portal,sspm_29,Utilización de la capacidad instalada en la industria. En porcentaje. Base 2006,sspm,googlebot,otros_rastreadores,1
+2025-01-01,portal,jgm_10,Nómina del personal civil de la Administración Pública Nacional (APN),jgm,gptbot,rastreadores_IA,1
+2025-07-01,portal,energia_55b83784-8f04-4018-91c7-027163c615b3,Producción de GLP,energia,meta-externalagent,rastreadores_IA,182
+2025-07-01,portal,agroindustria_9b8396dc-e22f-4a2d-988b-496909c5d7e5,Tabaco - Acopio,agroindustria,bingbot,otros_rastreadores,9
+2025-11-01,portal,sspm_351,Índices de salarios industriales básicos de convenios en la Capital Federal desde 1962,sspm,googlebot,otros_rastreadores,37
+2025-01-01,portal,dine_5,Resultados Provisionales Elecciones 2015,dine,dotbot,otros_rastreadores,3
+2025-08-01,portal,enacom_TOTAL-NACIO-DE-ACCES-40941,Total nacional de accesos a televisión por suscripción y televisión satelital,enacom,searchbot,rastreadores_IA,2
+2025-12-01,api-series,sspm_197,Índice de Precios al Consumidor de la Provincia de San Luis. Base 2003 = 100,sspm,bingbot,otros_rastreadores,57
+2025-07-01,portal,defensa_c65c06be-2305-4776-b9a3-2b8d23c37bd7,Programa de Investigación y Desarrollo para la Defensa (PIDDEF),defensa,thinkbot,otros_rastreadores,1
+2025-01-01,portal,obras_7,Sistema sociodemográfico - Población,obras,meta-externalagent,rastreadores_IA,309
+2025-09-01,api-series,sspm_180,Indices Bursátiles Argentina. Desagregación sectorial,sspm,semrushbot,otros_rastreadores,13
+2025-07-01,portal,enacom_CONEC-AL-SERVI-DE-INTER,Conectividad al servicio de Internet,enacom,perplexity-user,agentes_IA,2
+2025-11-01,portal,energia_96d78704-874e-44eb-920b-2a13f346622c,Distribución Eléctrica - Concesiones de empresas distribuidoras,energia,otro bot,otros_rastreadores,1
+2025-08-01,portal,sspm_158,Remuneración imponible promedio de los trabajadores estables (RIPTE),sspm,meta-externalagent,rastreadores_IA,1156
+2025-02-01,portal,energia_5a005898-adf2-4c23-984b-8a46467b7868,Isotermas Atlas 2002,energia,facebookexternalhit,utilidades,1
+2025-11-01,portal,sspm_375,Esquema Ahorro - Inversión - Financiamiento. Organismos Descentralizados. Base Caja.,sspm,dotbot,otros_rastreadores,18
+2025-04-01,api-series,agroindustria_514853fc-0a78-4b6f-a42f-8e89eab784c8,"Maíz - siembra, cosecha, producción, rendimiento",agroindustria,google-read-aloud,utilidades,16
+2025-04-01,portal,enargas_3cdc8613-a31e-477f-b738-030ed2067d06,Transferencias de fondos del ENARGAS,enargas,turnitin,otros_rastreadores,30
+2025-11-01,portal,energia_8fc4e505-bd4d-431e-863e-1e44b4f6ee01,Refinación de hidrocarburos -  Petroquímicas,energia,tiktokspider,utilidades,1
+2025-08-01,portal,ambiente_501cb1f2-781d-44d0-9f91-4984587bbe35,Certificaciones de emisiones gases efecto invernadero y consumo de vehículos livianos,ambiente,googlebot,otros_rastreadores,34
+2025-08-01,portal,sspre_2025,Presupuesto de la Administración Pública Nacional 2025.,sspre,proximic,otros_rastreadores,1
+2025-02-01,portal,jgm_30,Procesos de Contratación de la Obra Pública gestionados en la Plataforma CONTRATAR,jgm,dotbot,otros_rastreadores,2
+2025-05-01,portal,pami_7e63e63b-e3b9-4386-8782-38b22f4bf95b,Compras y contrataciones de Nivel Central- 2017,pami,gptbot,rastreadores_IA,24
+2025-11-01,portal,agroindustria_c19a5875-fb39-48b6-b0b2-234382722afb,SENASA - Existencias de bovinos,agroindustria,amazonbot,rastreadores_IA,11
+2025-10-01,portal,sspm_74,Intercambio Comercial Argentino,sspm,tiktokspider,utilidades,1
+2025-07-01,portal,transporte_21038a1a-c3c7-4494-b76a-3a2a8fbb83b5,Aterrizajes y despegues procesados por la Administración Nacional de Aviación Civil (ANAC),transporte,gemini-deep-research,agentes_IA,1
+2025-07-01,portal,sspm_73,"Costo Salarial  promedio del sector privado, por provincia",sspm,googlebot,otros_rastreadores,5
+2025-10-01,portal,agroindustria_72ca69b6-32a8-4210-9b48-4a77852d2995,Forestales - Inventario nacional de plantaciones por superficie,agroindustria,mj12bot,otros_rastreadores,3
+2025-07-01,portal,enargas_3cdc8613-a31e-477f-b738-030ed2067d06,Transferencias de fondos del ENARGAS,enargas,navegador,navegador,158
+2025-11-01,portal,produccion_ebc34553-30e4-479c-a8fe-16fc06b08c4a,Programa SOLUCIONA VERDE,produccion,thinkbot,otros_rastreadores,1
+2025-03-01,portal,educacion_13,Indicadores Educativos. Porcentaje de Sobreedad según estructura homogénea a nivel nacional.,educacion,gptbot,rastreadores_IA,103
+2025-06-01,portal,aaip_2,Reclamos sobre solicitudes de acceso a la información pública,aaip,navegador,navegador,50
+2025-01-01,portal,sspre_2005,Presupuesto de la Administración Pública Nacional 2005.,sspre,googlebot,otros_rastreadores,35
+2025-10-01,portal,energia_227cd0b0-2b36-4d4f-8a12-36c9c0ec4875,Precios de bioetanol,energia,searchbot,rastreadores_IA,2
+2025-04-01,portal,agroindustria_10105e94-c560-4b02-b15f-ef3ef764b833,"Trigo - siembra, cosecha, producción, rendimiento",agroindustria,searchbot,rastreadores_IA,4
+2025-01-01,portal,produccion_260b4fcf-d637-45ca-8e37-332face2c5ec,"Salarios promedio y mediano, por provincia y sector de actividad",produccion,bytespider,otros_rastreadores,92
+2025-10-01,portal,energia_72d74a8e-872e-4bc4-907a-c57b2d063158,Transporte Hidrocarburos - Ductos Troncales - Poliductos,energia,bingbot,otros_rastreadores,87
+2025-05-01,portal,pami_4696820f-ad31-40b7-9d49-fa96050c138e,Compras y contrataciones de Nivel Central- 2019,pami,meta-externalagent,rastreadores_IA,3
+2025-11-01,portal,sspm_31,Utilización de la capacidad instalada en la industria. En porcentaje. Base 2004,sspm,applebot,rastreadores_IA,2
+2025-11-01,api-series,sspm_356,Costo del Nivel de Vida en la Capital Federal.,sspm,gptbot,rastreadores_IA,16
+2025-02-01,portal,ambiente_3015d5f5-d032-4abc-a959-4eaea8c98fc2,Comercialización de fauna silvestre,ambiente,petalbot,otros_rastreadores,3
+2025-09-01,portal,justicia_7c268f77-e007-43ba-8a18-d50ef022f8e3,Registro de obsequios a funcionarios públicos,justicia,googleother,otros_rastreadores,7
+2025-10-01,portal,agroindustria_98360787-d5f7-4a09-bfcd-73e7303fe190,Lácteos - Estimación de la distribución y consumo,agroindustria,meta-externalagent,rastreadores_IA,168
+2025-04-01,portal,cultura_b8455aff-682b-451c-8222-6f227761b35a,Cuenta Satélite de Cultura: Valor Agregado Bruto (V.A.B.),cultura,dotbot,otros_rastreadores,2
+2025-03-01,portal,salud_1f287415-2bcf-43d4-8b80-e5290718695e,"Serie de profesionales de enfermería (auxiliarato, tecnicatura y licenciatura)",salud,barkrowler,otros_rastreadores,2
+2025-06-01,portal,sspm_168,Tipo de Cambio $-USD - Futuro Dólar,sspm,seekportbot,otros_rastreadores,1
+2025-11-01,portal,enacom_NUMER-MENSU-DE-DENUN,Denuncias mensuales recibidas,enacom,applebot,rastreadores_IA,11
+2025-11-01,portal,energia_590d1284-fd6d-4686-afd8-b3da5d90a6e9,Producción de Petróleo y Gas (SESCO),energia,gptbot,rastreadores_IA,339
+2025-09-01,portal,justicia_72d85f23-b751-4d12-935b-25e32ed9445e,Estadística de trámites de motovehículos,justicia,tiktokspider,utilidades,7
+2025-10-01,portal,enacom_NUMER-MENSU-DE-RECLA-88502,Reclamos mensuales recibidos por motivo de reclamo,enacom,dotbot,otros_rastreadores,6
+2025-06-01,portal,salud_d1350588-d8bb-4892-b21c-48738311e218,Nacidos Vivos Registrados por Jurisdicción de Residencia de la Madre - República Argentina,salud,chatgpt-user,agentes_IA,10
+2025-07-01,portal,transporte_e415ef29-5b24-447b-a5f4-963b60cba918,Líneas de transporte de RMBA,transporte,amazonbot,rastreadores_IA,2
+2025-05-01,portal,sspm_4,Oferta y Demanda Globales. Base 2004,sspm,searchbot,rastreadores_IA,2
+2025-11-01,portal,arsat_ba25465e-a9dd-4d6b-a8cb-444873c1718c,Personal,arsat,navegador,navegador,3144
+2025-09-01,api-series,turismo_78b880c1-50d5-4a0c-9c87-7350e70548c2,Encuesta de Turismo Internacional (ETI),turismo,amazonbot,rastreadores_IA,11
+2025-08-01,portal,renaper_4,Estructura de poblacion de origen extranjero,renaper,amazonbot,rastreadores_IA,4
+2025-11-01,portal,seguridad_5,Estadísticas sobre uso racional de la fuerza y empleo de armas de fuego en Fuerzas Federales,seguridad,dotbot,otros_rastreadores,21
+2025-07-01,portal,jgm_4,Sistema de Contrataciones Electrónicas,jgm,ahrefsbot,otros_rastreadores,1
+2025-10-01,portal,sspm_352,Índices de salarios industriales básicos de convenios en la Capital Federal.,sspm,no identificado,no identificado,3
+2025-03-01,portal,justicia_ee83de85-4305-4c53-9a9f-fd3d15e42c36,Registro Nacional de Sociedades,justicia,dotbot,otros_rastreadores,1
+2025-01-01,portal,sspm_452,Informe Mensual de Ingresos y Gastos del Sector Público Nacional No Financiero (IMIG),sspm,googlebot,otros_rastreadores,55
+2025-12-01,portal,smn_3,Estado del Tiempo presente,smn,otro bot,otros_rastreadores,1
+2025-11-01,portal,ssn_489f06f8-1527-4692-918d-33fd52fe533c,Liquidadores de siniestros y averías,ssn,googleother,otros_rastreadores,9
+2025-01-01,portal,arsat_ab89104c-1a04-4c9d-b31e-66a92e4b6d16,Finanzas,arsat,dotbot,otros_rastreadores,3
+2025-08-01,portal,energia_d961b791-19b5-4ada-a64c-66cba740f532,Actividad ambiental de petróleo y gas,energia,applebot,rastreadores_IA,1
+2025-01-01,portal,sspm_84,Balance de Pagos (MBP5),sspm,dotbot,otros_rastreadores,1
+2025-04-01,api-series,agroindustria_5f97a0b9-f677-4657-9e07-0cd3b98da754,INV - Superficie implantada con viñedos,agroindustria,semrushbot,otros_rastreadores,23
+2025-01-01,portal,sspre_2014,Presupuesto de la Administración Pública Nacional 2014.,sspre,semrushbot,otros_rastreadores,107
+2025-03-01,portal,produccion_fc87a3ab-e6b1-49db-bba4-dbb697645527,Distribución geográfica de los establecimientos productivos,produccion,dotbot,otros_rastreadores,1
+2025-07-01,portal,ambiente_a84def2c-5233-41b1-9bc5-868671a84a92,Decomisos por comercio ilegal de especies,ambiente,dotbot,otros_rastreadores,3
+2025-11-01,portal,turismo_c9dc110e-2a09-4b51-ac0a-a2db2ca76fbb,Padrón Único Nacional de Alojamiento,turismo,amazonbot,rastreadores_IA,20
+2025-05-01,api-series,sspm_373,Esquema Ahorro - Inversión - Financiamiento. Tesoro Nacional. Base Caja.,sspm,tiktokspider,utilidades,4
+2025-06-01,portal,dine_1,Preservación de Resultados Electorales,dine,perplexity-user,agentes_IA,2
+2025-03-01,portal,sspm_373,Esquema Ahorro - Inversión - Financiamiento. Tesoro Nacional. Base Caja.,sspm,petalbot,otros_rastreadores,1
+2025-08-01,portal,smn_1,Prónostico del Tiempo a 5 días,smn,googlebot,otros_rastreadores,29
+2025-11-01,portal,transporte_e7bc3c33-b10c-41c4-9eb5-445bed8f61ab,Aeropuertos,transporte,navegador,navegador,79
+2025-11-01,portal,enacom_INGRE-POR-LA-OPERA-DEL,Ingresos por la operación del servicio de Internet fijo,enacom,googlebot,otros_rastreadores,131
+2025-02-01,api-series,sspm_145,Índice de Precios al Consumidor Nacional (IPC). Base diciembre 2016.,sspm,petalbot,otros_rastreadores,61
+2025-08-01,portal,acumar_578c1927-6119-4fef-a1d3-d3e2aab815b4,Solicitudes de Información Pública 2021 - ACUMAR,acumar,claudebot,rastreadores_IA,24
+2025-02-01,portal,sspm_338,Flujos porcentuales netos de Inversión Extranjera Directa,sspm,chatgpt-user,agentes_IA,1
+2025-07-01,portal,trabajo_1,Programa de Recuperación Productiva II,trabajo,meta-externalagent,rastreadores_IA,82
+2025-04-01,portal,produccion_461c26b9-b5fd-47af-bdaf-4311934ea9f1,Concentración anual del valor exportado por complejo exportador,produccion,yandexbot,otros_rastreadores,1
+2025-01-01,portal,energia_61c8fc78-540f-463b-aefb-ef854e6baed1,Reservas de Petróleo y Gas,energia,bingbot,otros_rastreadores,78
+2025-07-01,portal,cultura_0560ef96-55ca-4026-b70a-d638e1541c05,Mapa Cultural: Agentes y Actividades Culturales,cultura,bytespider,otros_rastreadores,1
+2025-11-01,api-series,sspm_38,Ventas al Mercado Interno de Producción Nacional. Base 1994,sspm,proximic,otros_rastreadores,1
+2025-01-01,portal,sspm_50,Empleo total y por sector de actividad,sspm,meta-externalagent,rastreadores_IA,267
+2025-06-01,api-series,sspm_49,"Población Urbana, población económicamente activa, ocupados, desocupados y subocupados",sspm,semrushbot,otros_rastreadores,7
+2025-01-01,api-series,sspm_21,Índice de Salario por Obrero (ISO) (Revisado),sspm,bytespider,otros_rastreadores,1
+2025-04-01,portal,sspre_2024,Presupuesto de la Administración Pública Nacional 2024.,sspre,googleother,otros_rastreadores,7
+2025-03-01,portal,sspm_359,Datos históricos de la industria siderúrgica,sspm,meta-externalagent,rastreadores_IA,207
+2025-07-01,portal,desarrollo-social_d1e40846-b06c-4c0b-a8af-3ccc78ea1b7c,Programa de acompañamiento para el egreso de jóvenes sin cuidados parentales,desarrollo-social,otro bot,otros_rastreadores,1
+2025-08-01,portal,exterior_05,Guía Diplomática,exterior,bingbot,otros_rastreadores,40
+2025-04-01,portal,transporte_533366f4-cfb6-4492-8d3b-26d9436321e4,Sistema Ferroviario Integrado (SIFER),transporte,searchbot,rastreadores_IA,4
+2025-11-01,portal,salud_dff3bf69-3514-42a3-a2aa-041495895ab2,Recetas de medicamentos esenciales,salud,bytespider,otros_rastreadores,1
+2025-05-01,portal,energia_f91e3405-2bd0-47eb-81bd-5d73835ec005,Producción de Petróleo desde 1950,energia,chatgpt-user,agentes_IA,5
+2025-04-01,portal,justicia_e41e8224-f868-4688-9fae-94d320f8ee5e,Tesauro SAIJ de Derecho Argentino,justicia,gptbot,rastreadores_IA,4
+2025-11-01,portal,cultura_4c15684d-6d23-4855-a144-0ee1e3419bc1,Rutas Culturales,cultura,bingbot,otros_rastreadores,57
+2025-09-01,api-series,sspm_47,Principales variables ocupacionales. EPH continua. Subocupación demandante,sspm,python,apps_autor,52
+2025-03-01,portal,produccion_240b0886-e98a-400f-8eb9-b9d61ae15922,Catálogo de programas,produccion,amazonbot,otros_rastreadores,1
+2025-04-01,portal,sspm_325,Puestos de trabajo registrados por sector de actividad económica en el sector privado,sspm,dotbot,otros_rastreadores,2
+2025-05-01,portal,sspm_163,Importaciones según el Nomenclador Común del Mercosur (NCM),sspm,semrushbot,otros_rastreadores,9
+2025-10-01,api-series,sspm_352,Índices de salarios industriales básicos de convenios en la Capital Federal.,sspm,navegador,navegador,2
+2025-01-01,portal,sspm_357,Exportaciones por provincia y por país de destino,sspm,navegador,navegador,149
+2025-10-01,portal,transporte_95730d49-4dd2-4542-899f-c8aa968051ee,Informe Matriz Origen-Destino vial de Transporte de Cargas,transporte,chatgpt-user,agentes_IA,30
+2025-11-01,portal,desarrollo-social_2961336b-d95c-4967-a88f-cfda923b21d6,Hacemos Futuro (2018-2020),desarrollo-social,baiduspider,otros_rastreadores,1
+2025-12-01,portal,jgm_16,Indicadores de la Red de Datos Abiertos de la Administración Pública Nacional (APN),jgm,meta-externalagent,rastreadores_IA,2148
+2025-02-01,portal,ambiente_3bde7244-fffa-4357-b7b1-2c6277098455,Grandes eventos de educación ambiental,ambiente,chatgpt-user,agentes_IA,3
+2025-03-01,portal,transporte_7e34d3d7-d9a9-4be2-820b-2e8141664284,SUBE - Cantidad de tarjetas (usuarios) por día.,transporte,dataforseobot,otros_rastreadores,1
+2025-02-01,portal,agroindustria_c237b284-63c2-4c10-8c06-29c5220c647c,Lácteos - Producción de leche hasta 2016,agroindustria,semrushbot,otros_rastreadores,25
+2025-04-01,portal,produccion_17ca3a14-1278-4de3-a238-205da6066c89,Proyectos de litio en el mundo (Tablero global del litio - SIACAM),produccion,searchbot,rastreadores_IA,2
+2025-02-01,portal,pami_daddeba3-0b33-4fe0-b660-9df8d188b021,Centros de jubilados,pami,petalbot,otros_rastreadores,1
+2025-08-01,portal,sspm_152,"Asalariados registrados del sector privado, por rama de actividad de la ocupación principal.",sspm,bingbot,otros_rastreadores,52
+2025-03-01,portal,enacom_SANCI-A-PREST-71848,Número y monto de sanciones a operadores por reclamos de usuarios por motivo,enacom,googlebot,otros_rastreadores,15
+2025-07-01,portal,sspm_323,Componentes del VAB por sector de actividad económica,sspm,chatgpt-user,agentes_IA,1
+2025-10-01,portal,energia_24f18cbb-0898-46f3-a64a-c90f178e3db6,Autoridades nacionales desde 1944,energia,navegador,navegador,25
+2025-07-01,api-series,sspm_36,Ventas de Supermercados (Base 1996) - SERIE DESCONTINUADA,sspm,gptbot,rastreadores_IA,20
+2025-08-01,portal,energia_d29ba763-7ae5-4e18-85bf-03c323bbd163,Energías Renovables - Balance por radio censal de Energía derivada de la Biomasa WISDOM,energia,amazonbot,otros_rastreadores,20
+2025-07-01,portal,sspm_318,Ingreso de la inversión extranjera directa por sector - BCRA,sspm,googlebot,otros_rastreadores,9
+2025-10-01,portal,sspm_145,Índice de Precios al Consumidor Nacional (IPC). Base diciembre 2016.,sspm,slackbot-linkexpanding,utilidades,1
+2025-04-01,portal,produccion_a89260c1-86a4-4668-95ff-93d2d51a8da4,Programa POTENCIAR Satelital,produccion,semrushbot,otros_rastreadores,16
+2025-01-01,portal,sspm_366,Pozos de petróleo y metros perforados,sspm,meta-externalagent,rastreadores_IA,97
+2025-07-01,portal,turismo_453b2446-f93b-440e-9f51-f6471c57259a,Turismo Social,turismo,semrushbot,otros_rastreadores,25
+2025-04-01,portal,desarrollo-social_e0691629-1af3-4cdd-bb83-b91d3926a372,Monotributo Social,desarrollo-social,meta-externalagent,rastreadores_IA,991
+2025-01-01,portal,sspm_338,Flujos porcentuales netos de Inversión Extranjera Directa,sspm,searchbot,rastreadores_IA,13
+2025-10-01,portal,jgm_3,Base de Series de Tiempo de la Administración Pública Nacional,jgm,gptbot,rastreadores_IA,515
+2025-11-01,portal,otros_siep_17,Indicadores de Remuneraciones de Trabajadores Registrados (OEDE) - Discontinuado,otros,adsbot-google-mobile,otros_rastreadores,1
+2025-10-01,portal,energia_768d848f-22eb-4d6f-b878-77982fb5f65d,Obras de GAS,energia,meta-externalagent,rastreadores_IA,147
+2025-12-01,portal,agroindustria_022957c0-60a0-4c1a-8160-e601bbbf8012,INASE - Producción de semillas por especies y ubicación,agroindustria,bytespider,otros_rastreadores,3
+2025-02-01,portal,transporte_1f3fa9d5-471e-4fce-aad8-2f074151d9a8,Aeródromos,transporte,turnitin,otros_rastreadores,3
+2025-01-01,portal,salud_29e8fcd4-2f27-4034-b869-f627620dd10f,Total de beneficiarios inscriptos al Programa Sumar con Cobertura Efectiva Básica (CEB),salud,googlebot,otros_rastreadores,70
+2025-09-01,portal,sspm_77,Exportaciones FOB por país y region,sspm,tiktokspider,utilidades,7
+2025-05-01,portal,smn_9,Listado de Estaciones Meteorológicas del SMN,smn,whatsapp,utilidades,1
+2025-05-01,portal,educacion_13,Indicadores Educativos. Porcentaje de Sobreedad según estructura homogénea a nivel nacional.,educacion,semrushbot,otros_rastreadores,51
+2025-03-01,portal,sspre_2020,Presupuesto de la Administración Pública Nacional 2020.,sspre,navegador,navegador,28
+2025-05-01,portal,obras_10,Sistema sociodemográfico - Cuidados,obras,semrushbot,otros_rastreadores,8
+2025-01-01,api-series,agroindustria_1e46b460-afdb-4ceb-8ced-75e668d0ffdf,Lácteos - Exportaciones,agroindustria,googleother,otros_rastreadores,2
+2025-07-01,portal,agroindustria_aa0600b2-13f7-45be-8fdf-656262d73005,SENASA - Movimientos bovinos,agroindustria,bingbot,otros_rastreadores,23
+2025-11-01,portal,produccion_74fbc455-ed31-442a-8dd1-4359de3b2641,Plan Nacional de Calidad,produccion,bingbot,otros_rastreadores,19
+2025-08-01,portal,energia_d29ba763-7ae5-4e18-85bf-03c323bbd163,Energías Renovables - Balance por radio censal de Energía derivada de la Biomasa WISDOM,energia,dotbot,otros_rastreadores,10
+2025-10-01,portal,sspm_50,Empleo total y por sector de actividad,sspm,yandexbot,otros_rastreadores,1
+2025-03-01,portal,sspm_37,Ventas en centros de compras (DISCONTINUADO),sspm,chatgpt-user,agentes_IA,8
+2025-05-01,portal,sspm_64,Población con ingresos por debajo de la línea de pobreza. EPH puntual y continua.,sspm,navegador,navegador,38
+2025-11-01,api-series,otros_siep_1,Índice de Tipo de Cambio Real Sectorial Efectivo - Discontinuado,otros,googledocs,apps_autor,12
+2025-12-01,portal,agroindustria_8fbbf6a5-44c9-4e89-895f-445f821e7029,Aves - Índice del Costo de la Producción de Pollos Parrilleros,agroindustria,otro bot,otros_rastreadores,10
+2025-01-01,portal,agroindustria_dd869135-da85-4739-a0dc-e1351e1ca2cd,Ganadería - Exportación de equinos,agroindustria,no identificado,no identificado,1
+2025-04-01,portal,energia_84bf14b4-47bf-4efb-ad7c-0d70684a50d3,Obras de generación de electricidad,energia,petalbot,otros_rastreadores,1
+2025-10-01,portal,inti_1,Oferta tecnológica del Instituto Nacional de Tecnologia Industrial,inti,searchbot,rastreadores_IA,3
+2025-11-01,portal,sspm_179,Títulos Públicos de Deuda,sspm,googleother,otros_rastreadores,2
+2025-10-01,portal,energia_bc71d6c7-677b-4fcd-807b-882747339fbf,Plantas Productoras de Aceite Vegetal,energia,dataforseobot,otros_rastreadores,3
+2025-03-01,portal,sspm_458,Ventas en centros de compras nacional,sspm,amazonbot,rastreadores_IA,4
+2025-03-01,api-series,sspm_344,Tasa de Subocupación por aglomerado 1974-2003,sspm,bingbot,otros_rastreadores,41
+2025-07-01,portal,energia_2d730da0-632f-4722-8e6f-4e4f5f40b9ab,Energías renovables - Irradiancia normal directa,energia,tiktokspider,utilidades,15
+2025-02-01,portal,transporte_1c8c3a4b-ecdc-4e3d-9771-a3bf0a11e546,COVID-19,transporte,dataforseobot,otros_rastreadores,1
+2025-09-01,portal,turismo_c0e7bc3d-553c-405c-8b32-79282b28ffd5,Conectividad Aérea,turismo,velenpublicwebcrawler,otros_rastreadores,1
+2025-03-01,portal,transporte_bc0e36f6-9775-4f20-86b5-56bf34baa224,TMDA,transporte,googlebot,otros_rastreadores,19
+2025-08-01,portal,produccion_93b8d901-ce4a-4e7f-9111-4a2fceb5606f,Concentración anual del valor exportado en los primeros 5 destinos y en los primeros 5 productos,produccion,googlebot,otros_rastreadores,5
+2025-05-01,api-series,sspm_34,Indicadores de evolución del sector agropecuario,sspm,barkrowler,otros_rastreadores,18
+2025-05-01,api-series,sspm_101,Índice de Precios al Consumidor GBA (IPC-GBA). Base diciembre 2016.,sspm,google-apps-script,apps_autor,258
+2025-05-01,portal,turismo_09679fe3-7379-481d-a36a-6b1e3d7374b1,Previaje,turismo,perplexitybot,rastreadores_IA,7
+2025-09-01,api-series,sspm_33,Indicador sintético de la actividad de la construcción (ISAC). Base 2004.,sspm,meta-externalagent,rastreadores_IA,2
+2025-07-01,portal,salud_5fcacd04-58eb-4b43-89a0-55231c58f1b4,Consultas medicamentos esenciales,salud,bingbot,otros_rastreadores,42
+2025-02-01,portal,jgm_6,Planes de Apertura de Datos,jgm,amazonbot,rastreadores_IA,8
+2025-08-01,portal,sspm_25,Índice de precios implícitos de la Oferta y Demanda Globales. Base 2004,sspm,navegador,navegador,23
+2025-08-01,portal,cultura_db056139-2cfd-40ab-bed2-dec44f87e4f8,Sector audiovisual,cultura,thinkbot,otros_rastreadores,1
+2025-03-01,portal,sspm_305,Valor Agregado Bruto a precios básicos por rama de actividad económica,sspm,yandexbot,otros_rastreadores,1
+2025-02-01,portal,sspm_9,"Producto Interno Bruto en dólares, Producto Interno Bruto per cápita y población",sspm,meta-externalagent,rastreadores_IA,616
+2025-01-01,portal,sspm_140,Participación de los principales socios comerciales en el comercio argentino,sspm,bingbot,otros_rastreadores,48
+2025-07-01,portal,agroindustria_7d3c7fe8-5582-41bc-9e04-d23d88b648d3,SENASA - Movimientos cérvidos,agroindustria,navegador,navegador,15
+2025-05-01,api-series,defensa_b026cef2-d1cb-4081-a545-2691bfe2c835,Personal Militar según Género,defensa,scrapy,apps_autor,2
+2025-01-01,api-series,sspm_379,Esquema Ahorro - Inversión - Financiamiento. Sector Público Nacional. Base Caja.,sspm,navegador,navegador,156
+2025-01-01,portal,produccion_f43d6d24-8ed3-40fe-821b-f25e017c1850,Salarios por departamento/partido y sector de actividad,produccion,petalbot,otros_rastreadores,6
+2025-02-01,portal,cultura_d6d17db2-5faf-48aa-b7e5-bb47ad66898a,Cuenta Satélite de Cultura: Puestos de trabajo cultural,cultura,navegador,navegador,25
+2025-12-01,api-series,sspm_453,Índice de Producción Industrial Manufacturero (IPI),sspm,baiduspider,otros_rastreadores,31
+2025-09-01,portal,enargas_2d9707fd-d57f-41f1-8065-c4c6ab53a630,Reclamos resueltos por el ENARGAS,enargas,tiktokspider,utilidades,3
+2025-08-01,portal,energia_ce3693c7-4cab-40a1-9705-5b25b3d9145c,Notas y multas a empresas de GLP,energia,gptbot,rastreadores_IA,6
+2025-04-01,portal,obras_22,Conectividad multimodal e infraestructura del transporte - Modo vial,obras,perplexitybot,rastreadores_IA,4
+2025-07-01,portal,educacion_1,Aprender 2016,educacion,amazonbot,rastreadores_IA,1
+2025-08-01,portal,sspm_37,Ventas en centros de compras (DISCONTINUADO),sspm,claudebot,rastreadores_IA,2
+2025-01-01,portal,ambiente_09924bea-0458-4777-ab54-e74cbc5d3e8e,Indicadores de emisiones de gases de efecto invernadero (GEI),ambiente,searchbot,rastreadores_IA,183
+2025-05-01,portal,salud_8e492bc3-48c1-4ec8-9568-8fa294d10d54,Métodos anticonceptivos distribuidos por el Plan Nacional de Prevención del Embarazo No Intencional,salud,yandexbot,otros_rastreadores,1
+2025-01-01,portal,sspm_331,Factores de explicación de Base Monetaria,sspm,meta-externalagent,rastreadores_IA,125
+2025-05-01,portal,sspm_193,Índice de Precios al Consumidor de la Ciudad de Buenos Aires.,sspm,navegador,navegador,57
+2025-08-01,portal,smn_4,Observaciones diarias de Temperaturas Extremas,smn,yandexbot,otros_rastreadores,1
+2025-10-01,portal,energia_3933032d-779b-4653-a069-7ad230674e79,Generación Eléctrica Bruta Asociada a redes desde 1930,energia,tiktokspider,utilidades,2
+2025-03-01,portal,energia_ff0a9eff-cf79-4688-bfe8-1a5a59258113,Expansión de Redes de Distribución,energia,barkrowler,otros_rastreadores,1
+2025-11-01,portal,salud_2ebd602e-3138-40c0-847a-f3eb8f520887,Alimentos Libres de Gluten,salud,gptbot,rastreadores_IA,21
+2025-03-01,portal,energia_bf7914d6-1174-4766-a632-0e7d62068b25,Instalaciones de hidrocarburos - Puertos regasificadores de GNL,energia,barkrowler,otros_rastreadores,1
+2025-12-01,portal,smn_5,Registro de Temperatura (365 días),smn,navegador,navegador,395
+2025-07-01,api-series,sspm_9,"Producto Interno Bruto en dólares, Producto Interno Bruto per cápita y población",sspm,googlebot,otros_rastreadores,17
+2025-01-01,portal,salud_c0158cee-4220-4ad0-b48b-717d86c0b899,Métodos anticonceptivos e insumos distribuidos por el PNSSyR,salud,bytespider,otros_rastreadores,15
+2025-04-01,portal,sspre_2000,Presupuesto de la Administración Pública Nacional 2000.,sspre,googleother,otros_rastreadores,3
+2025-09-01,api-series,sspm_388,Producto Interno Bruto Sectorial 1970-1980,sspm,bytespider,otros_rastreadores,5
+2025-02-01,portal,sspm_322,Encuesta de Turismo Internacional,sspm,searchbot,rastreadores_IA,1
+2025-03-01,api-series,sspm_363,Producción y ventas de petróleo y derivados,sspm,bingbot,otros_rastreadores,338
+2025-05-01,portal,salud_0eb46cb9-abf1-4faa-a6fe-47d3ac87dd74,Beneficiarios medicamentos esenciales,salud,googlebot,otros_rastreadores,4
+2025-11-01,portal,sedronar_10,Encuesta nacional sobre consumo y prácticas de cuidado (encoprac) - 2022,sedronar,bytespider,otros_rastreadores,4
+2025-07-01,portal,agroindustria_e0b0f7b1-0f9d-4fd6-bed7-614312d62a91,SENASA - Movimientos piscícola,agroindustria,applebot,rastreadores_IA,1
+2025-12-01,api-series,sspm_69,"Costo Salarial, por rama de actividad económica",sspm,googleother,otros_rastreadores,3
+2025-02-01,portal,justicia_5ddf7915-47c7-44d1-9246-30573ec05f95,Registro de viajes financiados por terceros,justicia,bingbot,otros_rastreadores,38
+2025-08-01,portal,sspm_353,Salarios básicos de convenio del peón de la industria manufacturera,sspm,searchbot,rastreadores_IA,4
+2025-11-01,portal,sspm_145,Índice de Precios al Consumidor Nacional (IPC). Base diciembre 2016.,sspm,yandexbot,otros_rastreadores,4
+2025-08-01,portal,energia_7b3dccac-d1b5-4708-81d1-e909a01aa0ec,Empresas y Cooperativas Distribuidoras,energia,chatgpt-user,agentes_IA,56
+2025-10-01,portal,agroindustria_e3152064-2394-4820-bc80-291f85596642,Censo - Tasa de ruralidad por radio censal,agroindustria,googlebot,otros_rastreadores,35
+2025-06-01,portal,agroindustria_b8d69703-ebc5-4cc0-a52c-0cc9e404489f,Granos - Centros de acopio,agroindustria,barkrowler,otros_rastreadores,1
+2025-10-01,portal,ambiente_9.0,Estado del suelo,ambiente,navegador,navegador,243
+2025-03-01,portal,agroindustria_8b4d6a1f-753d-4707-9085-bdcbbc47f00b,Frutas y hortalizas - Precios mayoristas,agroindustria,amazonbot,otros_rastreadores,1
+2025-05-01,portal,enargas_3cdc8613-a31e-477f-b738-030ed2067d06,Transferencias de fondos del ENARGAS,enargas,dotbot,otros_rastreadores,3
+2025-03-01,portal,acumar_eb9758ea-7c90-4548-adbe-a43eabc5604d,Agentes Contaminantes de la Cuenca Matanza Riachuelo,acumar,gptbot,rastreadores_IA,246
+2025-07-01,portal,sspre_Clasificadores presupuestarios,Presupuesto de la Administración Pública Nacional .,sspre,perplexity-user,agentes_IA,4
+2025-04-01,portal,sspm_41,Indicadores de producción de la Industria manufacturera,sspm,tiktokspider,utilidades,51
+2025-05-01,portal,cultura_7cede781-9d4d-42d7-9329-b6c487dc405a,Cuenta Satélite de Cultura: producción,cultura,claudebot,rastreadores_IA,5
+2025-09-01,portal,justicia_1ab0cc03-ab9b-4520-975c-5757d87d1061,Estadística de trámites de automotores,justicia,googleother,otros_rastreadores,2
+2025-08-01,portal,sspm_5,Producto Interno Bruto a precios de mercado - Valor Agregado Bruto a precios de productor. Base 1993,sspm,semrushbot,otros_rastreadores,14
+2025-03-01,portal,ambiente_48.0,Clima,ambiente,navegador,navegador,236
+2025-10-01,portal,trabajo_1,Programa de Recuperación Productiva II,trabajo,googleother,otros_rastreadores,39
+2025-11-01,portal,sspre_2017,Presupuesto de la Administración Pública Nacional 2017.,sspre,gptbot,rastreadores_IA,233
+2025-04-01,portal,salud_d1350588-d8bb-4892-b21c-48738311e218,Nacidos Vivos Registrados por Jurisdicción de Residencia de la Madre - República Argentina,salud,bingbot,otros_rastreadores,38
+2025-10-01,portal,sspm_344,Tasa de Subocupación por aglomerado 1974-2003,sspm,bingbot,otros_rastreadores,32
+2025-11-01,portal,otros_6,Inmuebles Propios del Estado Nacional y Alquilados,otros,bingbot,otros_rastreadores,31
+2025-02-01,portal,energia_df832dab-b67c-4952-9f37-1bd28136967a,Padrón de medidores de petróleo y gas,energia,navegador,navegador,38
+2025-03-01,portal,ambiente_0060e144-5b8a-405d-a8fc-bad574ed2153,Humedales de Argentina dentro de la Convención Ramsar,ambiente,searchbot,rastreadores_IA,9
+2025-08-01,portal,agroindustria_f68d3d04-2fc1-495c-a22a-8b3eb3a0cf51,SENASA - Existencias Bovinas en Tambos,agroindustria,meta-externalagent,rastreadores_IA,88
+2025-02-01,portal,sspm_176,Índice de Precios al Consumidor GBA - Base 1988. SERIE DISCONTINUADA,sspm,yandexbot,otros_rastreadores,3
+2025-04-01,portal,agroindustria_1e46b460-afdb-4ceb-8ced-75e668d0ffdf,Lácteos - Exportaciones,agroindustria,ahrefsbot,otros_rastreadores,1
+2025-02-01,portal,jgm_25,Comunidad Abierta,jgm,navegador,navegador,46
+2025-04-01,api-series,sspm_172,Principales subgrupos de recaudación tributaria,sspm,barkrowler,otros_rastreadores,10
+2025-11-01,portal,renaper_5,Movilidad Residencial en Argentina,renaper,otro bot,otros_rastreadores,4
+2025-10-01,portal,transporte_5a9e7694-aeaa-437d-959d-fff332f2a40c,Solicitudes de Acceso a Información Pública,transporte,tiktokspider,utilidades,5
+2025-06-01,portal,renaper_7,Población Nacionalizada en Argentina,renaper,navegador,navegador,298
+2025-11-01,portal,agroindustria_40c1ddf3-95b7-4721-8ccb-ac3e4ee10fe0,"Lino - siembra, cosecha, producción, rendimiento",agroindustria,bytespider,otros_rastreadores,2
+2025-08-01,portal,ambiente_35.0,Incendios forestales,ambiente,curl,apps_autor,1
+2025-11-01,api-series,agroindustria_534a4ff8-9eb2-47db-b449-aef801d963a3,Lácteos - Porcentaje de Sólidos en Leche Cruda,agroindustria,semrushbot,otros_rastreadores,12
+2025-05-01,portal,sspm_301,Distribución personal del ingreso por  deciles,sspm,navegador,navegador,186
+2025-05-01,portal,sspm_3,Oferta y Demanda Globales. Datos desestacionalizados. Base 2004,sspm,bingbot,otros_rastreadores,22
+2025-10-01,portal,educacion_13,Indicadores Educativos. Porcentaje de Sobreedad según estructura homogénea a nivel nacional.,educacion,yandexbot,otros_rastreadores,15
+2025-07-01,portal,energia_3933032d-779b-4653-a069-7ad230674e79,Generación Eléctrica Bruta Asociada a redes desde 1930,energia,googlebot,otros_rastreadores,8
+2025-01-01,api-series,turismo_78b880c1-50d5-4a0c-9c87-7350e70548c2,Encuesta de Turismo Internacional (ETI),turismo,ahrefsbot,otros_rastreadores,4
+2025-05-01,api-series,sspm_160,Balance de Pagos (MBP6),sspm,navegador,navegador,194
+2025-11-01,portal,salud_f70b1357-b57e-4077-9746-af8193243207,"Porc. de Cobertura de la vacuna Triple Viral (SRP). Sarampión, Parotiditis o Paperas y Rubeóla.",salud,applebot,rastreadores_IA,1
+2025-01-01,portal,agroindustria_6c17e5cd-bccd-4536-a08c-ff01d4e0f0e7,Ganadería - Indicadores bovinos anuales,agroindustria,turnitin,otros_rastreadores,5
+2025-08-01,portal,acumar_578c1927-6119-4fef-a1d3-d3e2aab815b4,Solicitudes de Información Pública 2021 - ACUMAR,acumar,googlebot,otros_rastreadores,9
+2025-05-01,portal,smn_9,Listado de Estaciones Meteorológicas del SMN,smn,tiktokspider,utilidades,5
+2025-04-01,portal,sspm_332,Principales Indicadores del Sistema Financiero,sspm,bingbot,otros_rastreadores,60
+2025-02-01,portal,pami_2d3f8855-903e-4771-9af5-f62b80552310,Centros de día,pami,facebookexternalhit,utilidades,2
+2025-10-01,portal,agroindustria_c0d9a055-7c21-4616-840b-f70410996489,Granos - Molienda,agroindustria,perplexitybot,rastreadores_IA,1
+2025-01-01,portal,defensa_69feab44-63cb-453e-a8e4-fb1742b2ae51,Documentación preservada de Archivos de las Fuerzas Armadas,defensa,chatgpt-user,agentes_IA,4
+2025-04-01,api-series,turismo_453b2446-f93b-440e-9f51-f6471c57259a,Turismo Social,turismo,semrushbot,otros_rastreadores,436
+2025-10-01,portal,sspm_144,Posición de Inversión Internacional neta,sspm,navegador,navegador,249
+2025-04-01,portal,ambiente_05657188-4d10-4c1c-be3d-3308db35cc22,Asignación presupuestaria para construcción de obras para tratamientos de residuos,ambiente,petalbot,otros_rastreadores,1
+2025-06-01,portal,justicia_d4a7a48d-d5c5-48e3-b820-0bc308d57e3c,Codificación de delitos del Código Penal Argentino,justicia,gptbot,rastreadores_IA,1
+2025-03-01,portal,enacom_TELEF-MOVIL-NUMER-DE-LLAMA,Telefonía móvil: número de llamadas salientes,enacom,amazonbot,otros_rastreadores,2
+2025-08-01,portal,agroindustria_de482fcc-ecbb-4a79-8211-76d42c862048,Maíz - Destino industrial,agroindustria,gptbot,rastreadores_IA,8
+2025-02-01,api-series,sspm_90,Agregados monetarios,sspm,navegador,navegador,852
+2025-10-01,portal,sspm_64,Población con ingresos por debajo de la línea de pobreza. EPH puntual y continua.,sspm,bingbot,otros_rastreadores,38
+2025-12-01,portal,salud_27c588e8-43d0-411a-a40c-7ecc563c2c9f,Defunciones ocurridas y registradas en la República Argentina,salud,google-read-aloud,utilidades,8
+2025-11-01,portal,educacion_3.0,Padrón Oficial de Establecimientos Educativos,educacion,perplexitybot,rastreadores_IA,1
+2025-03-01,portal,jgm_30,Procesos de Contratación de la Obra Pública gestionados en la Plataforma CONTRATAR,jgm,chatgpt-user,agentes_IA,17
+2025-03-01,portal,sspm_322,Encuesta de Turismo Internacional,sspm,searchbot,rastreadores_IA,8
+2025-03-01,portal,justicia_1ab0cc03-ab9b-4520-975c-5757d87d1061,Estadística de trámites de automotores,justicia,amazonbot,rastreadores_IA,9
+2025-12-01,portal,ambiente_17.0,Productos forestales,ambiente,meta-externalagent,rastreadores_IA,130
+2025-07-01,portal,sspm_22,Índice de precios implícitos del Valor Agregado Bruto. Base 1993,sspm,yandexbot,otros_rastreadores,1
+2025-02-01,portal,sspm_188,Política de Ingresos. Asignación Universal Por Hijo para la Protección Social y por Embarazo.,sspm,googlebot,otros_rastreadores,20
+2025-10-01,portal,sspm_305,Valor Agregado Bruto a precios básicos por rama de actividad económica,sspm,no identificado,no identificado,1
+2025-10-01,portal,salud_c1643775-18e1-40fd-9e7f-0cebb5b1abe6,Defunciones Generales Mensuales ocurridas y registradas en la República Argentina.,salud,no identificado,no identificado,4
+2025-08-01,portal,educacion_5,Base de Datos por Escuela 2017,educacion,amazonbot,otros_rastreadores,12
+2025-06-01,portal,agroindustria_dd869135-da85-4739-a0dc-e1351e1ca2cd,Ganadería - Exportación de equinos,agroindustria,semrushbot,otros_rastreadores,24
+2025-10-01,portal,interior_dd032084-b7eb-4317-9151-05fc850c1654,Ingresos y Egresos de personas al pais y Residencias Otorgadas.,interior,seekportbot,otros_rastreadores,1
+2025-06-01,portal,sedronar_11,Estudio nacional en población general sobre consumo de sustancias psicoactivas - 2008,sedronar,navegador,navegador,75
+2025-04-01,portal,sspm_351,Índices de salarios industriales básicos de convenios en la Capital Federal desde 1962,sspm,searchbot,rastreadores_IA,4
+2025-06-01,portal,transporte_a615d532-f4bc-4148-815c-aa0d96d22197,"SUBE Operaciones de viaje por mes de Región Metropolitana de Buenos Aires, agregado",transporte,googlebot,otros_rastreadores,7
+2025-03-01,portal,ambiente_10.0,Degradación en tierras,ambiente,barkrowler,otros_rastreadores,5
+2025-03-01,api-series,sspm_325,Puestos de trabajo registrados por sector de actividad económica en el sector privado,sspm,navegador,navegador,262
+2025-10-01,portal,ambiente_894b56e5-6861-4863-965c-3ba12da7edd3,Muestreos de calidad de agua de Red de Intercambio de Información de los Gobiernos Locales (RIIGLO),ambiente,chatgpt-user,agentes_IA,40
+2025-03-01,portal,ambiente_a0f15169-f826-4657-b53f-0471bf6392e3,Inventario Nacional de Glaciares - Ley N° 26639,ambiente,searchbot,rastreadores_IA,12
+2025-10-01,portal,justicia_d9a963ea-8b1d-4ca3-9dd9-07a4773e8c23,Base Infoleg de Normativa Nacional,justicia,yandexbot,otros_rastreadores,2
+2025-08-01,portal,salud_2d008878-d0d7-44d8-a6f8-e5ec1ed769fe,Base de datos de la 2° Encuesta Nacional de Nutrición y Salud (ENNyS2) 2018-2019,salud,adsbot-google-mobile,otros_rastreadores,1
+2025-08-01,portal,ambiente_0060e144-5b8a-405d-a8fc-bad574ed2153,Humedales de Argentina dentro de la Convención Ramsar,ambiente,amazonbot,rastreadores_IA,9
+2025-06-01,portal,sspm_430,Relevamiento de Expectativas de Mercado (REM),sspm,amazonbot,rastreadores_IA,2
+2025-11-01,portal,energia_65101748-c98b-47f1-bf35-c282ba7b492a,Disponibilidad de petróleo a fin de mes,energia,dotbot,otros_rastreadores,17
+2025-06-01,portal,ssprys_01,Indicadores Sectoriales y Provinciales,ssprys,chatgpt-user,agentes_IA,14
+2025-02-01,portal,salud_2ccd96b6-8cfc-4cd2-a685-6d2298a97b60,Tasas de sífilis por 100 mil habitantes por sexo y jurisdicción de residencia,salud,meta-externalagent,rastreadores_IA,623
+2025-01-01,portal,spu_65ba968f-53e3-4750-bf7d-735791a38449,Ofertas de Educación Superior de Instituciones,spu,turnitin,otros_rastreadores,3
+2025-11-01,portal,pami_9937b24d-abad-45fb-8158-c1c5684d2635,Nomenclador de prácticas médicas- valor por cápitas y  módulos,pami,bingbot,otros_rastreadores,137
+2025-02-01,portal,seguridad_1,SNIC - Total país. Estadísticas criminales en la República Argentina,seguridad,bytespider,otros_rastreadores,26
+2025-05-01,portal,transporte_533366f4-cfb6-4492-8d3b-26d9436321e4,Sistema Ferroviario Integrado (SIFER),transporte,searchbot,rastreadores_IA,8
+2025-05-01,portal,produccion_79f79319-a6d0-416c-a194-777fa3d4808d,Distribución del empleo formal en el AMBA,produccion,searchbot,rastreadores_IA,4
