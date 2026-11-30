@@ -1,6 +1,6 @@
-# Proyecto Integrador de Machine Learning
+# Predicción de tráfico en el portal de datos abiertos de Argentina
 
-Proyecto final del curso de Machine Learning de Talento Tech. Es un problema de regresión: predecir la cantidad de consultas (`hits`) que recibe un dataset publicado en el portal de datos abiertos de Argentina, a partir de variables como el organismo que lo publica, el tipo de origen de la consulta (persona, buscador, rastreador de IA) y el mes.
+Proyecto de Machine Learning orientado a un problema de regresión: predecir la cantidad de consultas (`hits`) que recibe un dataset publicado en el portal de datos abiertos de Argentina, a partir de variables como el organismo que lo publica, el tipo de origen de la consulta (persona, buscador, rastreador de IA) y el mes.
 
 ## Dataset
 
